@@ -3,6 +3,6 @@
 
 ### Coneixements
 * HTML5 / CSS3
-* Javascript
+* Javascript 2.0
 * Responsive Web Design
 * Adobe Suite
